@@ -1,0 +1,11 @@
+{
+  "name": "WASH-MASTER.KZ — Ремонт стиральных машин в Алматы",
+  "short_name": "WASH-MASTER",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2954e0",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
